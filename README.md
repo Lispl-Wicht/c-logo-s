@@ -17,7 +17,9 @@
  
 Version 0.0.25 (18 June 2026 -- 24 June 2026)
  
-*cLogos* is a faithful, living implementation of
+*cLogos* is an 
+[Open Educational Ressource](https://www.unesco.org/en/open-educational-resources), 
+and as such a faithful, living implementation of 
 [**Berkeley Logo**](https://github.com/jrincayc/ucblogo-code), written in
 [**Common Lisp**](https://common-lisp.net/) as the host language. 
 Current development targets [**SBCL**](https://www.sbcl.org/).
